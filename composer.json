@@ -1,0 +1,17 @@
+{
+    "name": "rafi-ikhsan/spk_saw",
+    "authors": [
+        {
+            "name": "IhsanRafi",
+            "email": "ihsanrafi1209@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "1.29.12"
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
